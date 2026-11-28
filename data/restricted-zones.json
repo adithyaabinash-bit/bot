@@ -1,0 +1,24 @@
+[
+  {
+    "id": "c8233006-73f5-4457-9acd-729fd53a350a",
+    "name": "No-Break Zone #1",
+    "minX": 345,
+    "maxX": 371,
+    "minY": -64,
+    "maxY": 320,
+    "minZ": 2192,
+    "maxZ": 2216,
+    "createdAt": 1795756280494
+  },
+  {
+    "id": "dd521cbd-a317-41ec-8d53-95755e5fd37a",
+    "name": "No-Break Zone #2",
+    "minX": 370,
+    "maxX": 399,
+    "minY": -64,
+    "maxY": 320,
+    "minZ": 2193,
+    "maxZ": 2215,
+    "createdAt": 1795756282785
+  }
+]

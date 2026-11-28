@@ -1,0 +1,6 @@
+{
+  "name": "MINEAI",
+  "description": "Advanced Minecraft Java Edition AI Bot, Pathfinding, Live 3D World Viewer & Autonomous Control Platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

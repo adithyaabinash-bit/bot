@@ -1,0 +1,2977 @@
+{
+  "resource_locations": {
+    "oak_log": [
+      {
+        "id": "9698e4ad-3a9a-4917-8698-d5f4e9bd3349",
+        "resource": "oak_log",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 373,
+          "y": 71,
+          "z": 2198
+        },
+        "landmark": "plains oak log deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": false,
+        "status": "inaccessible",
+        "lastVisited": "2026-11-27T05:10:29.453Z",
+        "collectionHistory": [
+          {
+            "timestamp": 1795756229454,
+            "collected": 0,
+            "note": "Navigation to (373, 71, 2198) failed: The goal was changed before it could be completed!"
+          }
+        ]
+      },
+      {
+        "id": "f39b5d21-0f0b-4834-b0ae-76384d558373",
+        "resource": "oak_log",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 396,
+          "y": 65,
+          "z": 2213
+        },
+        "landmark": "plains oak log deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": false,
+        "status": "exhausted",
+        "lastVisited": "2026-11-27T05:10:28.405Z",
+        "collectionHistory": [
+          {
+            "timestamp": 1795756228405,
+            "collected": 0,
+            "note": "No accessible oak_log blocks remaining"
+          }
+        ]
+      },
+      {
+        "id": "c5d80684-67f9-46f1-83f4-f110358cce4d",
+        "resource": "oak_log",
+        "biome": "forest",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 396,
+          "y": 71,
+          "z": 2258
+        },
+        "landmark": "forest oak log deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": false,
+        "status": "exhausted",
+        "lastVisited": "2026-11-27T05:10:59.270Z",
+        "collectionHistory": [
+          {
+            "timestamp": 1795756259270,
+            "collected": 0,
+            "note": "No accessible oak_log blocks remaining"
+          }
+        ]
+      },
+      {
+        "id": "a1139488-f51e-49f7-adee-7dc3feac48cd",
+        "resource": "oak_log",
+        "biome": "forest",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 428,
+          "y": 71,
+          "z": 2262
+        },
+        "landmark": "forest oak log deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "40cbac74-921e-4a80-8486-c73a0c9d9823",
+        "resource": "oak_log",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -495,
+          "y": 79,
+          "z": 168
+        },
+        "landmark": "savanna oak log deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "dec00b29-bb91-47c8-844d-e40af53499c3",
+        "resource": "oak_log",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -520,
+          "y": 76,
+          "z": 185
+        },
+        "landmark": "savanna oak log deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "22b8b567-416a-489c-940b-102f78875700",
+        "resource": "oak_log",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -504,
+          "y": 66,
+          "z": 215
+        },
+        "landmark": "savanna oak log deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "a62441d4-4040-4f5e-845d-eee5dc4c512e",
+        "resource": "oak_log",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -490,
+          "y": 80,
+          "z": 290
+        },
+        "landmark": "plains oak log deposit",
+        "estimatedQuantity": 36,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "5169e4f6-fd1d-43e5-866f-35af3dead3fc",
+        "resource": "oak_log",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -523,
+          "y": 85,
+          "z": 157
+        },
+        "landmark": "savanna oak log deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "60a46ed3-9009-4db3-9e6b-9ee94007bbbf",
+        "resource": "oak_log",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -444,
+          "y": 75,
+          "z": 265
+        },
+        "landmark": "savanna oak log deposit",
+        "estimatedQuantity": 16,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "a39853a7-228f-429d-bbfc-015e9e2ecf98",
+        "resource": "oak_log",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -539,
+          "y": 80,
+          "z": 210
+        },
+        "landmark": "savanna oak log deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      }
+    ],
+    "sand": [
+      {
+        "id": "306b4a04-823b-4bb2-9f3f-a6cae46ae127",
+        "resource": "sand",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 370,
+          "y": 63,
+          "z": 2224
+        },
+        "landmark": "plains sand deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "b02e2578-5852-42c7-bcef-091ae4424b5a",
+        "resource": "sand",
+        "biome": "river",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 386,
+          "y": 62,
+          "z": 2232
+        },
+        "landmark": "river sand deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "e7df1ae7-734c-4bf0-be14-d9c56333a29b",
+        "resource": "sand",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 406,
+          "y": 61,
+          "z": 2236
+        },
+        "landmark": "plains sand deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "2bbf60dc-9849-45e8-aec9-d5d350c20991",
+        "resource": "sand",
+        "biome": "river",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 428,
+          "y": 59,
+          "z": 2241
+        },
+        "landmark": "river sand deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "8d491b90-8ed6-463f-8d96-1a2c14b7927b",
+        "resource": "sand",
+        "biome": "forest",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 412,
+          "y": 64,
+          "z": 2257
+        },
+        "landmark": "forest sand deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "e1b8ffea-d9aa-4a6f-b383-1f5d084f4e8e",
+        "resource": "sand",
+        "biome": "forest",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 373,
+          "y": 54,
+          "z": 2294
+        },
+        "landmark": "forest sand deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "fb7eed41-111c-42aa-bdd8-c280890828a0",
+        "resource": "sand",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -483,
+          "y": 63,
+          "z": 173
+        },
+        "landmark": "savanna sand deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "01af7acb-2670-4d91-9159-733834e054a3",
+        "resource": "sand",
+        "biome": "river",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -494,
+          "y": 61,
+          "z": 201
+        },
+        "landmark": "river sand deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "6bf5dde7-9a0f-4b08-bca1-f3f08a0b7464",
+        "resource": "sand",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -497,
+          "y": 59,
+          "z": 217
+        },
+        "landmark": "savanna sand deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "448d2d41-0a1a-4a5f-ada2-5e5129759fdb",
+        "resource": "sand",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -508,
+          "y": 64,
+          "z": 242
+        },
+        "landmark": "savanna sand deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "e1d41b00-d15e-4bd8-a513-03f23e7e9ca2",
+        "resource": "sand",
+        "biome": "river",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -489,
+          "y": 61,
+          "z": 239
+        },
+        "landmark": "river sand deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "ac06dbc9-59a7-4d1e-bc2a-b771b0c47c1c",
+        "resource": "sand",
+        "biome": "ocean",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -526,
+          "y": 53,
+          "z": 101
+        },
+        "landmark": "ocean sand deposit",
+        "estimatedQuantity": 8,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      }
+    ],
+    "gravel": [
+      {
+        "id": "fd8cde19-a698-494b-b822-8e8f8c5ebf7c",
+        "resource": "gravel",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 375,
+          "y": 58,
+          "z": 2198
+        },
+        "landmark": "plains gravel deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "34570cf6-a7cf-4955-91b1-3c6098ba0c63",
+        "resource": "gravel",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 403,
+          "y": 63,
+          "z": 2222
+        },
+        "landmark": "plains gravel deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "db227adf-bf04-4f00-b9ad-a466ce036ed8",
+        "resource": "gravel",
+        "biome": "forest",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 387,
+          "y": 50,
+          "z": 2240
+        },
+        "landmark": "forest gravel deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "e4443255-6979-4cdd-9dae-3f31cd1d82cb",
+        "resource": "gravel",
+        "biome": "river",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 422,
+          "y": 53,
+          "z": 2239
+        },
+        "landmark": "river gravel deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "61ab3fa3-68dc-46ca-8eb5-40716fc79df6",
+        "resource": "gravel",
+        "biome": "forest",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 402,
+          "y": 70,
+          "z": 2268
+        },
+        "landmark": "forest gravel deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "74916865-fddc-498e-922d-a29a8a6a7157",
+        "resource": "gravel",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 375,
+          "y": 54,
+          "z": 2230
+        },
+        "landmark": "plains gravel deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "f707b387-b2dd-453b-a2fc-749545bbbf3c",
+        "resource": "gravel",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -482,
+          "y": 77,
+          "z": 143
+        },
+        "landmark": "savanna gravel deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "ef05ef2f-e1c2-4785-982a-fd9e618a5305",
+        "resource": "gravel",
+        "biome": "stony_shore",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -530,
+          "y": 80,
+          "z": 151
+        },
+        "landmark": "stony_shore gravel deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "8591e9ca-2382-4ccc-91ea-c3106389270b",
+        "resource": "gravel",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -505,
+          "y": 71,
+          "z": 167
+        },
+        "landmark": "savanna gravel deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "2ac215e4-b334-4e65-9ff9-db8f1f5a1fe6",
+        "resource": "gravel",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -518,
+          "y": 69,
+          "z": 207
+        },
+        "landmark": "savanna gravel deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "86d80f1b-b123-4866-b4bf-937a58313880",
+        "resource": "gravel",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -506,
+          "y": 54,
+          "z": 251
+        },
+        "landmark": "savanna gravel deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "23dc3069-96d7-4de3-b484-88bbfd45f5b2",
+        "resource": "gravel",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -482,
+          "y": 64,
+          "z": 282
+        },
+        "landmark": "plains gravel deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "7de8d8b1-83ff-46f9-886e-9c3a52d41690",
+        "resource": "gravel",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -463,
+          "y": 81,
+          "z": 301
+        },
+        "landmark": "plains gravel deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "8cc15c38-9812-4bc6-b76a-b07d9e56a280",
+        "resource": "gravel",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -507,
+          "y": 76,
+          "z": 137
+        },
+        "landmark": "savanna gravel deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "41ce56e6-d2d1-4238-a891-aa70b1824c0e",
+        "resource": "gravel",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -509,
+          "y": 51,
+          "z": 187
+        },
+        "landmark": "savanna gravel deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "ce4a8041-18e9-49d3-a179-387698f76f57",
+        "resource": "gravel",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -482,
+          "y": 58,
+          "z": 245
+        },
+        "landmark": "savanna gravel deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "61c46578-aa46-4fc1-9f84-3699822b6a7b",
+        "resource": "gravel",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -465,
+          "y": 58,
+          "z": 311
+        },
+        "landmark": "plains gravel deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "2c17c11a-606c-49d9-b9d8-106b4aad160a",
+        "resource": "gravel",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -484,
+          "y": 74,
+          "z": 311
+        },
+        "landmark": "plains gravel deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "14b08371-61f0-47f7-a076-8b1405663032",
+        "resource": "gravel",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -503,
+          "y": 89,
+          "z": 313
+        },
+        "landmark": "plains gravel deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "16f0667f-8458-477a-aadc-444de891ac5e",
+        "resource": "gravel",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -465,
+          "y": 93,
+          "z": 331
+        },
+        "landmark": "plains gravel deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "e522ca7e-fdd2-462d-bad3-c9eaad1de2e6",
+        "resource": "gravel",
+        "biome": "stony_shore",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -468,
+          "y": 94,
+          "z": 109
+        },
+        "landmark": "stony_shore gravel deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "cf227538-17f2-4bb2-ba10-e5b5146a97d1",
+        "resource": "gravel",
+        "biome": "stony_shore",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -512,
+          "y": 78,
+          "z": 127
+        },
+        "landmark": "stony_shore gravel deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "c53fae21-c269-4654-b0be-4592ca9c71f2",
+        "resource": "gravel",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -530,
+          "y": 74,
+          "z": 186
+        },
+        "landmark": "savanna gravel deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "2a7acd3d-d874-414b-bc00-1575c765e356",
+        "resource": "gravel",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -546,
+          "y": 69,
+          "z": 213
+        },
+        "landmark": "savanna gravel deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      }
+    ],
+    "clay": [
+      {
+        "id": "870f5e9a-9e38-42d7-8331-d18921aa9439",
+        "resource": "clay",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 338,
+          "y": 56,
+          "z": 2216
+        },
+        "landmark": "plains clay deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "7eb2dadd-fc3c-495b-8744-ebd227686b66",
+        "resource": "clay",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 417,
+          "y": 55,
+          "z": 2236
+        },
+        "landmark": "plains clay deposit",
+        "estimatedQuantity": 40,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "bfc5e7dc-11df-4c01-8837-5f951d000383",
+        "resource": "clay",
+        "biome": "river",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 373,
+          "y": 58,
+          "z": 2245
+        },
+        "landmark": "river clay deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "8ed8ecf4-4a91-4af0-b594-50f9dd02c7c0",
+        "resource": "clay",
+        "biome": "river",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 420,
+          "y": 54,
+          "z": 2236
+        },
+        "landmark": "river clay deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "9976473b-4861-4dc1-80b1-c6ef03509c9d",
+        "resource": "clay",
+        "biome": "forest",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 423,
+          "y": 60,
+          "z": 2252
+        },
+        "landmark": "forest clay deposit",
+        "estimatedQuantity": 8,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "c5d691c3-0a31-4d5c-be87-61dddd4e37d1",
+        "resource": "clay",
+        "biome": "river",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -487,
+          "y": 58,
+          "z": 215
+        },
+        "landmark": "river clay deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "3a04e0b5-157e-4440-b5da-974a87dfb66e",
+        "resource": "clay",
+        "biome": "river",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -468,
+          "y": 61,
+          "z": 243
+        },
+        "landmark": "river clay deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "26cc661c-ba6e-44a5-8ce9-74d1e4fe06ac",
+        "resource": "clay",
+        "biome": "river",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -465,
+          "y": 55,
+          "z": 178
+        },
+        "landmark": "river clay deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      }
+    ],
+    "stone": [
+      {
+        "id": "5432649e-811a-4bda-a17d-340e97a51466",
+        "resource": "stone",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 371,
+          "y": 66,
+          "z": 2200
+        },
+        "landmark": "plains stone deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": false,
+        "status": "inaccessible",
+        "lastVisited": "2026-11-27T05:11:51.987Z",
+        "collectionHistory": [
+          {
+            "timestamp": 1795756311987,
+            "collected": 0,
+            "note": "Navigation to (371, 66, 2200) failed: The goal was changed before it could be completed!"
+          }
+        ]
+      },
+      {
+        "id": "cc1a072e-6226-4b6d-a2a4-e1df3a1f5448",
+        "resource": "stone",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 391,
+          "y": 60,
+          "z": 2219
+        },
+        "landmark": "plains stone deposit",
+        "estimatedQuantity": 48,
+        "visited": true,
+        "accessible": false,
+        "status": "exhausted",
+        "lastVisited": "2026-11-27T05:11:46.113Z",
+        "collectionHistory": [
+          {
+            "timestamp": 1795756223458,
+            "collected": 1,
+            "note": "Collected for cobblestone"
+          },
+          {
+            "timestamp": 1795756306113,
+            "collected": 0,
+            "note": "No accessible stone blocks remaining"
+          }
+        ]
+      },
+      {
+        "id": "82944d28-e29d-46b6-9e93-2db42ea93b30",
+        "resource": "stone",
+        "biome": "river",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 390,
+          "y": 60,
+          "z": 2240
+        },
+        "landmark": "river stone deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": false,
+        "status": "inaccessible",
+        "lastVisited": "2026-11-27T05:11:54.297Z",
+        "collectionHistory": [
+          {
+            "timestamp": 1795756314297,
+            "collected": 0,
+            "note": "Navigation to (390, 60, 2240) failed: The goal was changed before it could be completed!"
+          }
+        ]
+      },
+      {
+        "id": "aec7702e-97f8-444f-8f05-e3242f427c23",
+        "resource": "stone",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 412,
+          "y": 62,
+          "z": 2234
+        },
+        "landmark": "plains stone deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": false,
+        "status": "exhausted",
+        "lastVisited": "2026-11-27T05:10:18.013Z",
+        "collectionHistory": [
+          {
+            "timestamp": 1795756218014,
+            "collected": 0,
+            "note": "No accessible stone blocks remaining"
+          }
+        ]
+      },
+      {
+        "id": "ee3db8aa-2437-4562-8624-062fb951f091",
+        "resource": "stone",
+        "biome": "river",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 431,
+          "y": 57,
+          "z": 2241
+        },
+        "landmark": "river stone deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "9caab18c-3fa8-4141-a7bc-6b673f236ac2",
+        "resource": "stone",
+        "biome": "forest",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 399,
+          "y": 69,
+          "z": 2263
+        },
+        "landmark": "forest stone deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": false,
+        "status": "exhausted",
+        "lastVisited": "2026-11-27T05:10:05.225Z",
+        "collectionHistory": [
+          {
+            "timestamp": 1795756205225,
+            "collected": 0,
+            "note": "No accessible stone blocks remaining"
+          }
+        ]
+      },
+      {
+        "id": "3f095c58-2c1a-4ab7-b902-c4fe0d80a815",
+        "resource": "stone",
+        "biome": "stony_shore",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -491,
+          "y": 86,
+          "z": 135
+        },
+        "landmark": "stony_shore stone deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "2dc68c8b-84b7-4f1a-b9ae-87bd1be0ce89",
+        "resource": "stone",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -501,
+          "y": 84,
+          "z": 144
+        },
+        "landmark": "savanna stone deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "eba2eaca-b6c5-453a-bc77-b1f7cff1f03b",
+        "resource": "stone",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -510,
+          "y": 70,
+          "z": 173
+        },
+        "landmark": "savanna stone deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "ea9bf3cf-792a-4c44-b62a-7a7e05caebd9",
+        "resource": "stone",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -512,
+          "y": 69,
+          "z": 206
+        },
+        "landmark": "savanna stone deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "1821a89a-c22f-4624-a439-130c3297174d",
+        "resource": "stone",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -509,
+          "y": 68,
+          "z": 248
+        },
+        "landmark": "savanna stone deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "88a59759-105c-427f-8471-56df950c414c",
+        "resource": "stone",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -494,
+          "y": 73,
+          "z": 271
+        },
+        "landmark": "plains stone deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "45a7db5c-0d56-436e-9e72-ebd3892c904d",
+        "resource": "stone",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -472,
+          "y": 80,
+          "z": 288
+        },
+        "landmark": "plains stone deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "4836f97b-953c-469c-acad-c52f0cb9039a",
+        "resource": "stone",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -472,
+          "y": 68,
+          "z": 261
+        },
+        "landmark": "savanna stone deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "22908125-7567-481b-86c9-2f53d4c3dbaf",
+        "resource": "stone",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -473,
+          "y": 68,
+          "z": 260
+        },
+        "landmark": "plains stone deposit",
+        "estimatedQuantity": 24,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "852afcc2-531b-4873-ac75-23859ac9dc2d",
+        "resource": "stone",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -468,
+          "y": 64,
+          "z": 308
+        },
+        "landmark": "plains stone deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "535ce150-b3f6-40f6-ba6e-f83aa36fe564",
+        "resource": "stone",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -489,
+          "y": 77,
+          "z": 311
+        },
+        "landmark": "plains stone deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "03980f07-e1cc-40c2-8acb-fcf8534f03ad",
+        "resource": "stone",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -473,
+          "y": 91,
+          "z": 323
+        },
+        "landmark": "plains stone deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "d9d2132f-1280-4881-9b40-ad65afe9c6a8",
+        "resource": "stone",
+        "biome": "stony_shore",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -473,
+          "y": 94,
+          "z": 110
+        },
+        "landmark": "stony_shore stone deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "e2ea1370-9424-4a7e-804e-e627d09171cd",
+        "resource": "stone",
+        "biome": "stony_shore",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -525,
+          "y": 80,
+          "z": 134
+        },
+        "landmark": "stony_shore stone deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "ea21da94-fafc-435b-83a6-5d65e2c39885",
+        "resource": "stone",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -526,
+          "y": 78,
+          "z": 152
+        },
+        "landmark": "savanna stone deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "8bc8d8d2-bd63-4659-9fe5-e52ec9126ea5",
+        "resource": "stone",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -534,
+          "y": 76,
+          "z": 194
+        },
+        "landmark": "savanna stone deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "887c4e21-c9ee-44a7-8efa-6a600680429f",
+        "resource": "stone",
+        "biome": "stony_shore",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -501,
+          "y": 87,
+          "z": 113
+        },
+        "landmark": "stony_shore stone deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "6cb5bec5-48a6-47e1-acca-7d759e0452f3",
+        "resource": "stone",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -480,
+          "y": 71,
+          "z": 161
+        },
+        "landmark": "savanna stone deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      }
+    ],
+    "coal_ore": [
+      {
+        "id": "0e24eb90-f771-40db-865a-b0775cc1603d",
+        "resource": "coal_ore",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 374,
+          "y": 65,
+          "z": 2202
+        },
+        "landmark": "plains coal ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "6efc020b-91a9-4746-bc1b-edd17e807565",
+        "resource": "coal_ore",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 393,
+          "y": 59,
+          "z": 2221
+        },
+        "landmark": "plains coal ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "5f0c2686-46e4-4d57-84cf-86bdd264fc17",
+        "resource": "coal_ore",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 429,
+          "y": 62,
+          "z": 2234
+        },
+        "landmark": "plains coal ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "48704b24-0ffa-47a0-a331-d2e53408b1f8",
+        "resource": "coal_ore",
+        "biome": "forest",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 415,
+          "y": 56,
+          "z": 2250
+        },
+        "landmark": "forest coal ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "29ee30b0-eeeb-4d54-b713-506bfb59152c",
+        "resource": "coal_ore",
+        "biome": "forest",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 396,
+          "y": 69,
+          "z": 2265
+        },
+        "landmark": "forest coal ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "3a5c48e2-7671-43e7-b7ec-c3e62998e671",
+        "resource": "coal_ore",
+        "biome": "forest",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 396,
+          "y": 69,
+          "z": 2292
+        },
+        "landmark": "forest coal ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "b58c00d5-5fd4-426a-bb28-ff95e8aeb1ae",
+        "resource": "coal_ore",
+        "biome": "stony_shore",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -496,
+          "y": 83,
+          "z": 130
+        },
+        "landmark": "stony_shore coal ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "8aab7879-9938-4813-8e1c-8cb969cbf605",
+        "resource": "coal_ore",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -499,
+          "y": 76,
+          "z": 151
+        },
+        "landmark": "savanna coal ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "47973ba4-a936-4419-bf02-2b3181f3f6a1",
+        "resource": "coal_ore",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -515,
+          "y": 64,
+          "z": 165
+        },
+        "landmark": "savanna coal ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "68e90d12-1b6a-4d50-a6d6-473b781be184",
+        "resource": "coal_ore",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -512,
+          "y": 66,
+          "z": 207
+        },
+        "landmark": "savanna coal ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "6478d543-a1d0-4b17-ae9e-8c1a48e95a6e",
+        "resource": "coal_ore",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -511,
+          "y": 69,
+          "z": 250
+        },
+        "landmark": "savanna coal ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "9bf370ef-9d11-42fe-ba37-9516f36cabd9",
+        "resource": "coal_ore",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -499,
+          "y": 66,
+          "z": 268
+        },
+        "landmark": "plains coal ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "e3e1f6c4-29c2-4553-9893-9e9c250788b6",
+        "resource": "coal_ore",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -479,
+          "y": 71,
+          "z": 282
+        },
+        "landmark": "plains coal ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "cf69fbf2-eae5-40bf-a607-8d326b62b8ea",
+        "resource": "coal_ore",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -500,
+          "y": 59,
+          "z": 185
+        },
+        "landmark": "savanna coal ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "795bd261-081d-4f00-bf89-df1413f7c676",
+        "resource": "coal_ore",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -487,
+          "y": 59,
+          "z": 253
+        },
+        "landmark": "savanna coal ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "f45cde19-6ff6-44c5-9f3c-6edf1fac3925",
+        "resource": "coal_ore",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -462,
+          "y": 58,
+          "z": 298
+        },
+        "landmark": "plains coal ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "ef30e222-2f3f-455f-8b60-08022d4650ee",
+        "resource": "coal_ore",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -484,
+          "y": 67,
+          "z": 306
+        },
+        "landmark": "plains coal ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "8dcbb3f3-ce89-4663-a733-0b151e0a438a",
+        "resource": "coal_ore",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -500,
+          "y": 88,
+          "z": 314
+        },
+        "landmark": "plains coal ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "7924cdb5-fd62-40a0-9f54-1c3cc5c5fbc1",
+        "resource": "coal_ore",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -476,
+          "y": 87,
+          "z": 323
+        },
+        "landmark": "plains coal ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "89219dc1-12ac-46e0-8b09-e39639ebe8be",
+        "resource": "coal_ore",
+        "biome": "stony_shore",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -477,
+          "y": 92,
+          "z": 107
+        },
+        "landmark": "stony_shore coal ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "edfd6768-ca89-468b-bff9-af2bb7699c08",
+        "resource": "coal_ore",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -537,
+          "y": 75,
+          "z": 217
+        },
+        "landmark": "savanna coal ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "57b8cbf0-5a0f-454e-a088-acd56e92d1ec",
+        "resource": "coal_ore",
+        "biome": "stony_shore",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -471,
+          "y": 87,
+          "z": 135
+        },
+        "landmark": "stony_shore coal ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "14f6495e-45a9-4442-b071-e7cfd4d00ca4",
+        "resource": "coal_ore",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -473,
+          "y": 67,
+          "z": 163
+        },
+        "landmark": "savanna coal ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "3685b8b6-43f5-411c-b82c-aa0ad5510eca",
+        "resource": "coal_ore",
+        "biome": "river",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 388,
+          "y": 59,
+          "z": 2233
+        },
+        "landmark": "river coal ore deposit",
+        "estimatedQuantity": 36,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      }
+    ],
+    "iron_ore": [
+      {
+        "id": "a00cc954-b1df-482e-90a0-bea54d03f94b",
+        "resource": "iron_ore",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 361,
+          "y": 65,
+          "z": 2198
+        },
+        "landmark": "plains iron ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "c642b4c4-6997-4441-9332-f08e6c8a57e8",
+        "resource": "iron_ore",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 393,
+          "y": 60,
+          "z": 2215
+        },
+        "landmark": "plains iron ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "ea931ee1-6a19-4736-b0b8-c4dda329416e",
+        "resource": "iron_ore",
+        "biome": "forest",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 393,
+          "y": 49,
+          "z": 2254
+        },
+        "landmark": "forest iron ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "2eecb8b5-afb4-403b-93ca-8882a701ee9e",
+        "resource": "iron_ore",
+        "biome": "forest",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 414,
+          "y": 67,
+          "z": 2292
+        },
+        "landmark": "forest iron ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "40f0979c-92c9-4fd2-bbf3-b9b86a57b785",
+        "resource": "iron_ore",
+        "biome": "forest",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 389,
+          "y": 62,
+          "z": 2295
+        },
+        "landmark": "forest iron ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "3430d974-1a49-44aa-8ba3-5ece86a1f647",
+        "resource": "iron_ore",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -513,
+          "y": 72,
+          "z": 132
+        },
+        "landmark": "savanna iron ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "683ec73a-3c59-4ab2-be3b-faa3b28eb684",
+        "resource": "iron_ore",
+        "biome": "stony_shore",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -482,
+          "y": 70,
+          "z": 108
+        },
+        "landmark": "stony_shore iron ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "95d4e950-7747-49cf-954e-b7b3406eb39d",
+        "resource": "iron_ore",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -507,
+          "y": 60,
+          "z": 157
+        },
+        "landmark": "savanna iron ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "81352590-66bd-4c51-9697-f8eb0b264e41",
+        "resource": "iron_ore",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -510,
+          "y": 67,
+          "z": 216
+        },
+        "landmark": "savanna iron ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "f45486db-515f-4f4e-8d52-e19fe3607c6b",
+        "resource": "iron_ore",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -469,
+          "y": 63,
+          "z": 287
+        },
+        "landmark": "plains iron ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "1fdc027f-931a-4ed1-83e3-066b5c6f87a5",
+        "resource": "iron_ore",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -468,
+          "y": 65,
+          "z": 268
+        },
+        "landmark": "savanna iron ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "ed8e8fb3-714e-4071-912c-d8a3d4df4501",
+        "resource": "iron_ore",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -470,
+          "y": 65,
+          "z": 312
+        },
+        "landmark": "plains iron ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "ccc1add1-89f0-4f8a-8fb9-259c90c9dcea",
+        "resource": "iron_ore",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -495,
+          "y": 66,
+          "z": 310
+        },
+        "landmark": "plains iron ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "4a995f53-1ba7-40e0-9221-73e20955dd72",
+        "resource": "iron_ore",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -494,
+          "y": 89,
+          "z": 320
+        },
+        "landmark": "plains iron ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "a74bff0b-fe06-4ef9-8c20-ee8957c7ad1c",
+        "resource": "iron_ore",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -480,
+          "y": 67,
+          "z": 159
+        },
+        "landmark": "savanna iron ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "e31afc65-80e2-4421-8273-b3e5f25a5064",
+        "resource": "iron_ore",
+        "biome": "stony_shore",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -461,
+          "y": 82,
+          "z": 117
+        },
+        "landmark": "stony_shore iron ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "1d341e37-4a9e-4db4-9dd9-20eb5407caa0",
+        "resource": "iron_ore",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -539,
+          "y": 67,
+          "z": 218
+        },
+        "landmark": "savanna iron ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "ad4a881a-9913-4f27-9ef4-d5a174d061ec",
+        "resource": "iron_ore",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -510,
+          "y": 67,
+          "z": 258
+        },
+        "landmark": "savanna iron ore deposit",
+        "estimatedQuantity": 44,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "da5e661f-d156-428f-984d-fa9ba1924b86",
+        "resource": "iron_ore",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 419,
+          "y": 51,
+          "z": 2238
+        },
+        "landmark": "plains iron ore deposit",
+        "estimatedQuantity": 40,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "d2088fb3-27f4-4cee-a3f6-d1e50411d2ab",
+        "resource": "iron_ore",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -489,
+          "y": 55,
+          "z": 256
+        },
+        "landmark": "savanna iron ore deposit",
+        "estimatedQuantity": 40,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "b4e96155-be9c-474d-aafd-789fedb46802",
+        "resource": "iron_ore",
+        "biome": "river",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 404,
+          "y": 49,
+          "z": 2244
+        },
+        "landmark": "river iron ore deposit",
+        "estimatedQuantity": 36,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "6b3137c0-0397-4382-b9de-2eec1e00102c",
+        "resource": "iron_ore",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -512,
+          "y": 59,
+          "z": 265
+        },
+        "landmark": "plains iron ore deposit",
+        "estimatedQuantity": 28,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "abd3b2e9-580f-48c1-83c5-2835fa2d1e3e",
+        "resource": "iron_ore",
+        "biome": "stony_shore",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -542,
+          "y": 64,
+          "z": 143
+        },
+        "landmark": "stony_shore iron ore deposit",
+        "estimatedQuantity": 24,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "e0ad076a-55dc-43b9-9685-f6583af63109",
+        "resource": "iron_ore",
+        "biome": "stony_shore",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -520,
+          "y": 55,
+          "z": 138
+        },
+        "landmark": "stony_shore iron ore deposit",
+        "estimatedQuantity": 20,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      }
+    ],
+    "copper_ore": [
+      {
+        "id": "1d652245-3942-4cd6-8c38-34f58403d1f3",
+        "resource": "copper_ore",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 366,
+          "y": 66,
+          "z": 2202
+        },
+        "landmark": "plains copper ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "3b1ab8f1-8101-46c5-a5ad-da6ee7464c53",
+        "resource": "copper_ore",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 391,
+          "y": 60,
+          "z": 2214
+        },
+        "landmark": "plains copper ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "3c86595e-12ad-4d24-8dbf-6ce6a58d4470",
+        "resource": "copper_ore",
+        "biome": "river",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 392,
+          "y": 57,
+          "z": 2246
+        },
+        "landmark": "river copper ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "afda63c1-8813-44bf-b3cf-4e54a8622ff8",
+        "resource": "copper_ore",
+        "biome": "forest",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 391,
+          "y": 56,
+          "z": 2246
+        },
+        "landmark": "forest copper ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "b2763797-14e5-49a3-8f58-0f14a4c91ea2",
+        "resource": "copper_ore",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 412,
+          "y": 59,
+          "z": 2234
+        },
+        "landmark": "plains copper ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "45c8be3f-b29b-4335-a35b-f832308430fa",
+        "resource": "copper_ore",
+        "biome": "river",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 431,
+          "y": 58,
+          "z": 2236
+        },
+        "landmark": "river copper ore deposit",
+        "estimatedQuantity": 20,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "75e12737-5bb3-43e9-9d51-11cf31605807",
+        "resource": "copper_ore",
+        "biome": "forest",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 418,
+          "y": 55,
+          "z": 2249
+        },
+        "landmark": "forest copper ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "fb2334fb-9c97-4387-a02f-64167fdaf9bd",
+        "resource": "copper_ore",
+        "biome": "forest",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 387,
+          "y": 60,
+          "z": 2283
+        },
+        "landmark": "forest copper ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "74457a96-a258-4eba-962c-b6788bb305bc",
+        "resource": "copper_ore",
+        "biome": "stony_shore",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -491,
+          "y": 87,
+          "z": 132
+        },
+        "landmark": "stony_shore copper ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "1832b320-74dc-496e-b0a7-ae0d5b13cfef",
+        "resource": "copper_ore",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -500,
+          "y": 78,
+          "z": 152
+        },
+        "landmark": "savanna copper ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "66752b46-b443-4d79-a278-c45980c7ce00",
+        "resource": "copper_ore",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -507,
+          "y": 69,
+          "z": 178
+        },
+        "landmark": "savanna copper ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "561e8c61-8067-4a2f-a9ff-da80a7b169e0",
+        "resource": "copper_ore",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -515,
+          "y": 62,
+          "z": 236
+        },
+        "landmark": "savanna copper ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "25d5015b-30eb-46e4-a0fd-c9fb95472b7f",
+        "resource": "copper_ore",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -495,
+          "y": 71,
+          "z": 261
+        },
+        "landmark": "plains copper ore deposit",
+        "estimatedQuantity": 44,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "86de9809-0a74-4fa7-a59f-8aea0561b875",
+        "resource": "copper_ore",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -494,
+          "y": 66,
+          "z": 259
+        },
+        "landmark": "savanna copper ore deposit",
+        "estimatedQuantity": 28,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "f3720bf1-b10d-4571-adf2-70afc5adbe56",
+        "resource": "copper_ore",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -475,
+          "y": 74,
+          "z": 287
+        },
+        "landmark": "plains copper ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "5eb4d7a5-c576-40ee-909a-25674ba4ff4e",
+        "resource": "copper_ore",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -498,
+          "y": 56,
+          "z": 218
+        },
+        "landmark": "savanna copper ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "a113fdca-ad76-4d20-9fdf-2ad94eae2a7d",
+        "resource": "copper_ore",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -467,
+          "y": 61,
+          "z": 268
+        },
+        "landmark": "savanna copper ore deposit",
+        "estimatedQuantity": 16,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "fa501672-d596-4905-b8be-f79d5d313460",
+        "resource": "copper_ore",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -468,
+          "y": 59,
+          "z": 310
+        },
+        "landmark": "plains copper ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "31a71008-6afc-44cf-9334-8097eda02322",
+        "resource": "copper_ore",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -491,
+          "y": 75,
+          "z": 317
+        },
+        "landmark": "plains copper ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "5b072fb8-baa0-46bf-8d41-5620b44694b6",
+        "resource": "copper_ore",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -466,
+          "y": 85,
+          "z": 320
+        },
+        "landmark": "plains copper ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "c4baf40f-f8fd-468d-989b-4b8c70d18145",
+        "resource": "copper_ore",
+        "biome": "stony_shore",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -469,
+          "y": 92,
+          "z": 115
+        },
+        "landmark": "stony_shore copper ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "f92d8a8d-d490-4453-9f67-1172916a9abc",
+        "resource": "copper_ore",
+        "biome": "stony_shore",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -527,
+          "y": 80,
+          "z": 128
+        },
+        "landmark": "stony_shore copper ore deposit",
+        "estimatedQuantity": 24,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "d8b17a44-c523-4b8f-831f-75f2147991a6",
+        "resource": "copper_ore",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -526,
+          "y": 77,
+          "z": 151
+        },
+        "landmark": "savanna copper ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "8314fadd-6bb5-4549-a140-48e373fe5d66",
+        "resource": "copper_ore",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -528,
+          "y": 67,
+          "z": 200
+        },
+        "landmark": "savanna copper ore deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      }
+    ],
+    "birch_log": [
+      {
+        "id": "e1483ba3-4afd-4e55-a65c-29d4a03436ea",
+        "resource": "birch_log",
+        "biome": "forest",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 394,
+          "y": 69,
+          "z": 2253
+        },
+        "landmark": "forest birch log deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "11aabb4c-8fb0-476a-9aa9-a6c3588f81d5",
+        "resource": "birch_log",
+        "biome": "forest",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 423,
+          "y": 67,
+          "z": 2258
+        },
+        "landmark": "forest birch log deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "74344b30-df3d-4f95-b2af-d57307d67da8",
+        "resource": "birch_log",
+        "biome": "forest",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 386,
+          "y": 80,
+          "z": 2283
+        },
+        "landmark": "forest birch log deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      }
+    ],
+    "gold_ore": [
+      {
+        "id": "be25c513-1c8d-4cf7-a6bd-c23ba504b0ec",
+        "resource": "gold_ore",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": 387,
+          "y": 28,
+          "z": 2209
+        },
+        "landmark": "plains gold ore deposit",
+        "estimatedQuantity": 20,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "57ae138e-46a1-4f79-a2a7-38ae8a711880",
+        "resource": "gold_ore",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -490,
+          "y": 30,
+          "z": 252
+        },
+        "landmark": "savanna gold ore deposit",
+        "estimatedQuantity": 36,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "47cf331e-0eac-403b-af73-0987df27453d",
+        "resource": "gold_ore",
+        "biome": "plains",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -475,
+          "y": 27,
+          "z": 300
+        },
+        "landmark": "plains gold ore deposit",
+        "estimatedQuantity": 16,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      }
+    ],
+    "acacia_log": [
+      {
+        "id": "2630d9ad-da2b-42ea-8135-7a1953cf5e27",
+        "resource": "acacia_log",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -507,
+          "y": 82,
+          "z": 160
+        },
+        "landmark": "savanna acacia log deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "be328b7b-81b4-4d4d-9111-10d1cac9cb0f",
+        "resource": "acacia_log",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -507,
+          "y": 67,
+          "z": 229
+        },
+        "landmark": "savanna acacia log deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "224511b6-192b-424f-8008-d3281d14b07d",
+        "resource": "acacia_log",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -481,
+          "y": 74,
+          "z": 256
+        },
+        "landmark": "savanna acacia log deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      },
+      {
+        "id": "38cc3dde-3e59-44ee-a116-8c86e5a2f1d6",
+        "resource": "acacia_log",
+        "biome": "savanna",
+        "dimension": "overworld",
+        "coordinates": {
+          "x": -535,
+          "y": 79,
+          "z": 183
+        },
+        "landmark": "savanna acacia log deposit",
+        "estimatedQuantity": 48,
+        "visited": false,
+        "accessible": true,
+        "status": "known",
+        "lastVisited": null,
+        "collectionHistory": []
+      }
+    ]
+  }
+}

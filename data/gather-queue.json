@@ -1,0 +1,51 @@
+{
+  "active": false,
+  "paused": false,
+  "blueprintId": "wall_5x3",
+  "blueprintName": "Defensive Wall (5x3)",
+  "buildOrigin": null,
+  "skipBlocks": [],
+  "reserveExtra": 0,
+  "currentBiome": "plains",
+  "currentTaskDescription": "Ready to collect cobblestone",
+  "nextDestination": "river",
+  "totalNeeded": 15,
+  "totalCollected": 0,
+  "remainingTotal": 15,
+  "allReady": false,
+  "items": [
+    {
+      "id": "0b6e463a-cd5c-4f19-8770-15d747f638c2",
+      "order": 1,
+      "resource": "cobblestone",
+      "required": 15,
+      "availableAtStart": 0,
+      "needToCollect": 15,
+      "collected": 0,
+      "reserve": 0,
+      "status": "pending",
+      "method": "mine",
+      "preferredBiomes": [
+        "plains",
+        "forest",
+        "taiga",
+        "stony_peaks",
+        "jagged_peaks",
+        "windswept_hills"
+      ],
+      "targetBiome": "river",
+      "targetCoordinates": {
+        "x": 431,
+        "y": 57,
+        "z": 2241
+      },
+      "dependency": {
+        "rawMaterial": "stone",
+        "rawRequired": 15,
+        "processType": "direct"
+      },
+      "priorityScore": 1
+    }
+  ],
+  "updatedAt": 1795756318076
+}
